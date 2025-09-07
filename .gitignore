@@ -3,6 +3,7 @@ build*/
 Build*/
 Builds*/
 lib*/
+*cmake-build-*
 bin/
 *_Packaged
 *.exe
